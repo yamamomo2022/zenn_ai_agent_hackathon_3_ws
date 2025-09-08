@@ -1,0 +1,6 @@
+[submodule "zenn_ai_agent_hackathon_3_frontend"]
+	path = zenn_ai_agent_hackathon_3_frontend
+	url = git@github.com:yamamomo2022/zenn_ai_agent_hackathon_3_frontend.git
+[submodule "zenn_ai_agent_hackathon_3_backend"]
+	path = zenn_ai_agent_hackathon_3_backend
+	url = git@github.com:yamamomo2022/zenn_ai_agent_hackathon_3_backend.git
